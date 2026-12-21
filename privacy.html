@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1a1d);--ink:light-dark(#14262b,#e4ecec);--mute:light-dark(#5b6b70,#9fb0b4);--lake:#0b4f5c;--line:light-dark(#d9e2e3,#24373b);--tint:light-dark(#eef3f3,#14262b)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3",system-ui,sans-serif}
+h1,h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;line-height:1.15}
+a{color:light-dark(#0b4f5c,#7fc4cf)}
+header{background:var(--lake);color:#fff;padding:36px 20px 32px}
+header .in{max-width:720px;margin:0 auto;display:flex;gap:18px;align-items:center}
+header svg{flex:none;width:60px;height:60px}
+header h1{margin:0;font-size:clamp(28px,6vw,42px)}
+header p{margin:6px 0 0;color:#c8dee2}
+nav{max-width:720px;margin:0 auto;padding:14px 20px;display:flex;flex-wrap:wrap;gap:8px 18px;border-bottom:1px solid var(--line);font-size:15px}
+main{max-width:720px;margin:0 auto;padding:0 20px 56px}
+section{padding-top:26px}
+h2{font-size:25px;margin:0 0 10px}
+.key{background:var(--tint);border-left:4px solid var(--lake);padding:14px 18px;border-radius:0 12px 12px 0}
+.key p{margin:6px 0}
+table{width:100%;border-collapse:collapse;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--mute);font-weight:600}
+li{margin:6px 0}
+footer{max-width:720px;margin:0 auto;padding:20px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+</style>
+</head><body>
+<header><div class="in"><svg viewBox="0 0 108 108" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5" stroke-linejoin="round"><rect x="26" y="26" width="56" height="56"/><path d="M54,14.4 L93.6,54 L54,93.6 L14.4,54 Z"/></g><circle cx="54" cy="54" r="16" fill="#e0a526"/></svg><div><h1>Privacy policy</h1><p>Amanat by Mindpress, Android app. Effective 21 December 2026.</p></div></div></header>
+<nav><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="delete-account.html">Delete your account</a></nav>
+<main>
+
+<section><div class="key">
+<p><strong>Amanat</strong> lets mohallas and their committees keep their accounts: people, dues, donations, donated items and spending.</p>
+<p>We keep only what a committee enters to run its accounts. We don't sell data, show ads, or track you across other apps or websites.</p>
+<p>You can delete your login at any time from the app, or by email. See <a href="delete-account.html">Delete your account</a>.</p>
+</div></section>
+<section id="data"><h2>What we keep</h2>
+<table><thead><tr><th>Information</th><th>Why</th></tr></thead><tbody>
+<tr><td>Your mobile number or email address, and your password (stored only as a secure hash)</td><td>To sign you in. No SMS is sent to your number.</td></tr>
+<tr><td>If you choose Continue with Google: your Google account's name and email address</td><td>To sign you in with Google. We don't get your Google password or access to anything else in your Google account.</td></tr>
+<tr><td>Names, and phone numbers and email addresses where the committee adds them</td><td>To keep the mohalla's list of people, show officials' contact details to members, and send receipts and reminders.</td></tr>
+<tr><td>Payments, dues, expenses, dates, notes and payment modes</td><td>To keep each committee's ledger and work out what each member owes.</td></tr>
+<tr><td>Donations and donated items. A donor's name only if the donor agrees; it can be left out entirely</td><td>To record donations. Donor names are visible only to the committee's treasurer and the mohalla admin, never to members.</td></tr>
+<tr><td>Notices posted by officials</td><td>To share announcements with the mohalla.</td></tr>
+<tr><td>A notification token for your phone</td><td>To send dues reminders and notices as phone notifications (through Google Firebase Cloud Messaging).</td></tr>
+<tr><td>A record of who added, changed or removed entries</td><td>So the accounts can be checked.</td></tr>
+</tbody></table>
+<p>We do not collect your location, contacts, photos or advertising ID. The app has no analytics or advertising code.</p>
+</section>
+<section id="access"><h2>Who can see it</h2><ul>
+<li><strong>Members</strong> see their own dues and payments, each committee's totals, donated items, notices and the officials' contact details. They never see donors' names or other members' payments.</li>
+<li><strong>Treasurers, mohalla admins and full-view users</strong> see their mohalla's records.</li>
+<li><strong>The platform administrator</strong> can see every mohalla, to set it up and support it.</li>
+<li>One mohalla never sees another mohalla's data. This is enforced by the database, not only by the app.</li>
+</ul>
+<p>We don't share data with anyone else, except the service providers below that run the app, and where the law requires it.</p>
+</section>
+<section id="storage"><h2>Where it is stored and how it is protected</h2><ul>
+<li>Data is stored with Supabase (database and sign-in) in its Mumbai, India data centre.</li>
+<li>All traffic between the app and the server is encrypted (HTTPS).</li>
+<li>A backup is taken every night, encrypted with a password, and kept in a private Google Drive account used only for these backups. Backups are kept for up to 12 months.</li>
+<li>To connect reliably on networks that block the server's address, the app may look up that address through Google Public DNS or Cloudflare DNS over an encrypted connection. Only the server's name is sent.</li>
+<li>Entries are never silently deleted: a wrong entry is marked as voided, so the accounts stay complete.</li>
+<li>When you share a receipt or a statement, the app creates the file on your phone, and your phone's share menu sends it to the app you choose.</li>
+</ul>
+<p>We keep a committee's records for as long as the mohalla uses the app.</p>
+</section>
+<section id="delete"><h2>Deleting your account</h2>
+<p>In the app: ⋮ menu → <strong>Account and theme</strong> → <strong>Delete my account</strong>. Or follow the steps on <a href="delete-account.html">Delete your account</a>. Your login is removed; payments already recorded stay in the committee's accounts because they are part of its financial records.</p>
+</section>
+<section id="children"><h2>Children</h2><p>The app is meant for adults who run or belong to a committee. It is not directed at children under 18.</p></section>
+<section id="contact"><h2>Contact and changes</h2>
+<p>Questions about this policy or your data: <a href="mailto:wasimqur11@gmail.com">wasimqur11@gmail.com</a>.</p>
+<p>If we change this policy, we will update this page and its effective date.</p>
+</section>
+</main>
+<footer>Amanat by Mindpress. Questions: <a href="mailto:wasimqur11@gmail.com">wasimqur11@gmail.com</a></footer>
+</body></html>
