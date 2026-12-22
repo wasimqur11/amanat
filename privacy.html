@@ -45,6 +45,8 @@ footer{max-width:720px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
 <tr><td>Donations and donated items. A donor's name only if the donor agrees; it can be left out entirely</td><td>To record donations. Donor names are visible only to the committee's treasurer and the mohalla admin, never to members.</td></tr>
 <tr><td>Notices posted by officials</td><td>To share announcements with the mohalla.</td></tr>
 <tr><td>A notification token for your phone</td><td>To send dues reminders and notices as phone notifications (through Google Firebase Cloud Messaging).</td></tr>
+<tr><td>Crash reports</td><td>If the app crashes, it sends the technical error, the app version, the phone model and the Android version the next time it opens, so the problem can be fixed. No names, numbers or account data are included. Only the platform administrator sees them.</td></tr>
+<tr><td>Password reset requests</td><td>When you tap Forgot password, your login and the time are kept so your mohalla admin (or, for an admin, the platform administrator) can set a new password.</td></tr>
 <tr><td>A record of who added, changed or removed entries</td><td>So the accounts can be checked.</td></tr>
 </tbody></table>
 <p>We do not collect your location, contacts, photos or advertising ID. The app has no analytics or advertising code.</p>
@@ -63,6 +65,8 @@ footer{max-width:720px;margin:0 auto;padding:20px;border-top:1px solid var(--lin
 <li>A backup is taken every night, encrypted with a password, and kept in a private Google Drive account used only for these backups. Backups are kept for up to 12 months.</li>
 <li>To connect reliably on networks that block the server's address, the app may look up that address through Google Public DNS or Cloudflare DNS over an encrypted connection. Only the server's name is sent.</li>
 <li>Entries are never silently deleted: a wrong entry is marked as voided, so the accounts stay complete.</li>
+<li>App lock, if you turn it on, uses your phone's own fingerprint or screen lock. Your fingerprint never leaves the phone and the app never sees it.</li>
+<li>An admin's Excel export of the mohalla is created on their phone and never includes donors' names.</li>
 <li>When you share a receipt or a statement, the app creates the file on your phone, and your phone's share menu sends it to the app you choose.</li>
 </ul>
 <p>We keep a committee's records for as long as the mohalla uses the app.</p>
